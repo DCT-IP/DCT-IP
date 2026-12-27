@@ -71,13 +71,6 @@ Currently studying at MIT Manipal and learning by breaking, debugging, and rebui
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DCT-IP&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 </p>
 
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="village-dark.svg" />
-    <img alt="Contribution Village" src="village.svg" />
-  </picture>
-</div>
-
 > **Open to:** Quantitative/data engineering internships, backend or systems engineering roles, and collaborative open-source or research experiments.
 
 ## 📫 Connect with me
@@ -89,8 +82,11 @@ Currently studying at MIT Manipal and learning by breaking, debugging, and rebui
   <a href="https://www.linkedin.com/in/dheeman-chaitanya-thakur-47814338a/" target="_blank" rel="noopener noreferrer">
     <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="30" alt="LinkedIn" />
   </a>
-  <a href="
+</div>
+
+## 🌆 Contribution Village
 
 <div align="center">
-  <img src="assets/contribution-city.svg" alt="DCT-IP GitHub contribution city" width="100%" />
+  <img src="assets/contribution-city.svg" alt="GitHub contribution village" width="100%" />
 </div>
+
