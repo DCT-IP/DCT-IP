@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Dheeman Chaitanya Thakur 👋
+# Hello, I'm Dheeman Thakur 👋
 
 ### Mathematics and Computing Student · Quantitative Computing & Systems Developer
 
@@ -13,7 +13,7 @@ Currently studying at MIT Manipal and learning by breaking, debugging, and rebui
 
 </div>
 
-> **Currently:** Exploring numerical methods & quantitative modeling, backend API architecture (FastAPI/PostgreSQL/Redis), and systems programming in C/C++.
+> **Currently:** Exploring numerical methods & quantitative modeling, AI and LLMs, and systems programming in C/C++.
 
 <div align="center">
   <img width="100%" height="auto" alt="Dheeman Chaitanya Thakur profile banner" src="assets/cover.gif" />
@@ -61,19 +61,24 @@ Currently studying at MIT Manipal and learning by breaking, debugging, and rebui
 
 ## 📊 GitHub Activity &amp; Stats
 
+I use GitHub as a lab notebook for mathematical experiments, backend services, and systems programming. Most projects start as a question and end as something I can test, measure, and improve.
+
 <!-- STATS:START -->
 - **Profile:** [github.com/DCT-IP](https://github.com/DCT-IP) (auto-updated weekly via GitHub Actions)
 - **Fallback / Visual Cards:** Kept below as optional embeds—if external SVG hosts throttle, the Markdown summary above stays intact.
 <!-- STATS:END -->
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=DCT-IP&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="DCT-IP GitHub stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DCT-IP&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
+  <img src="https://img.shields.io/github/followers/DCT-IP?label=Followers&style=for-the-badge&color=7C3AED" alt="GitHub followers" />
+  <img src="https://img.shields.io/github/stars/DCT-IP?label=Profile%20stars&style=for-the-badge&color=06B6D4" alt="GitHub profile stars" />
+  <img src="https://img.shields.io/github/last-commit/DCT-IP/DCT-IP?label=Last%20profile%20update&style=for-the-badge&color=4E7FD4" alt="Last profile update" />
 </p>
 
 > **Open to:** Quantitative/data engineering internships, backend or systems engineering roles, and collaborative open-source or research experiments.
 
 ## 📫 Connect with me
+
+I’m always happy to talk about quantitative computing, backend engineering, systems programming, or interesting open-source ideas. If something here catches your eye, feel free to reach out.
 
 <div data-importer="socials" align="center">
   <a href="mailto:dheemanchaitanyathakur@gmail.com">
