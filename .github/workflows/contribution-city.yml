@@ -1,0 +1,48 @@
+name: Contribution City
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+    inputs:
+      username:
+        description: "GitHub username to render"
+        required: false
+        default: "DCT-IP"
+      theme:
+        description: "Theme (github-dark or mono)"
+        required: false
+        default: "github-dark"
+
+permissions:
+  contents: write
+
+jobs:
+  generate-city:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+
+      - name: Generate contribution city
+        id: city
+        uses: myfear/quarkus-contribution-city@v1
+        with:
+          github-token: ${{ secrets.CONTRIBUTION_TOKEN || secrets.GITHUB_TOKEN }}
+          username: ${{ inputs.username || github.repository_owner }}
+          weeks: "53"
+          height: "14"
+          theme: ${{ inputs.theme || 'github-dark' }}
+
+      - name: Move SVG into assets
+        run: |
+          mkdir -p assets
+          cp "${{ steps.city.outputs.svg-path }}" assets/contribution-city.svg
+
+      - name: Commit updated city SVG
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/contribution-city.svg
+          git diff --staged --quiet || git commit -m "chore: update contribution city SVG"
+          git push
